@@ -1,6 +1,6 @@
 # E13 · volatile, const and What the Optimizer May Do
 
-Video: VIDEO_LINK_PLACEHOLDER
+Video: https://youtu.be/3rtM_Ccx_Qo
 
 ```sh
 make answers        # E12 answers: cast vs memcpy, one -Wstrict-aliasing warning, same values
