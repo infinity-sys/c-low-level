@@ -1,0 +1,5 @@
+Debian GNU/Linux 13 (trixie)
+Linux x86_64
+gcc (Debian 14.2.0-19) 14.2.0
+GNU ld (GNU Binutils for Debian) 2.44
+GNU readelf (GNU Binutils for Debian) 2.44
