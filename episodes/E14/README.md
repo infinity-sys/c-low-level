@@ -1,6 +1,6 @@
 # E14 · Object Files and Symbols: nm, readelf and the ELF Format
 
-Video: VIDEO_LINK_PLACEHOLDER
+Video: https://youtu.be/sFjQ1-Q5NHY
 
 ```sh
 make answers-asm  # E13 answers: wait_ready reloads the volatile register, request_stop is one xchg
